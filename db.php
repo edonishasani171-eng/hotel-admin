@@ -1,5 +1,5 @@
 <?php
-$servername = "localhost";
+$servername = "74.220.48.0/24";
 $username = "root";
 $password = "";
 $dbname = "hotel_premium";
